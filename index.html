@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Furniture</title>
+    <!-- stylesheet link -->
+    <link rel="stylesheet" href="./style.css" />
+    <!-- favicon -->
+    <link rel="icon" href="./images/favicon-image.png" />
+    <!-- cdn link  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- font link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Share+Tech&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- navbar section  -->
+    <nav class="navbar">
+      <a class="brand" href="">
+        <i class="fa-brands fa-pied-piper-hat"></i>
+        <h3 class="brandName">MY COLLECTIONS</h3>
+      </a>
+
+      <!-- checkbox -->
+
+      <input type="checkbox" id="check" />
+
+      <!-- menu icon -->
+      <label class="icons" for="check">
+        <i id="menuIcon" class="fa-solid fa-bars"></i>
+        <!-- cancellation icon -->
+        <i id="xIcon" class="fa-solid fa-xmark"></i>
+      </label>
+
+      <!-- navlinks -->
+      <ul class="navlinks">
+        <li class="links"><a class="link" href="#mainHome">HOME</a></li>
+        <li class="links"><a class="link" href="#mainProduct">PRODUCTS</a></li>
+        <li class="links"><a class="link" href="#mainBanner">ABOUT</a></li>
+        <li class="links"><a class="link" href="#mainContact">CONTACT</a></li>
+      </ul>
+    </nav>
+    <!-- Hero section -->
+    <section id="mainHome" class="hero">
+      <!-- text content -->
+      <div class="heroText">
+        <h1 class="heroTitle">Vintage Collections For Your Home</h1>
+        <p class="heroPara">
+          Discover vintage and unique collections for your home.
+        </p>
+        <button class="shopButton">Shop Now</button>
+      </div>
+
+      <!-- image content-->
+      <div class="heroImage">
+        <img
+          class="furnitureImage"
+          src="./images/Cozy Vinyl Corner.png"
+          alt="no image "
+        />
+      </div>
+    </section>
+
+    <!-- Products section -->
+
+    <section id="mainProduct" class="products">
+      <!-- heading -->
+      <h1 class="productHead">OUR PRODUCTS</h1>
+      <!-- product container  -->
+      <div class="productContainer">
+        <!-- card 1 -->
+        <div class="card">
+          <!-- image -->
+          <img
+            class="cardImg"
+            src="./images/Cozy Vintage Interior.png"
+            alt="no image"
+          />
+          <!-- product name -->
+          <h3 class="productName">RADIOS</h3>
+          <!-- product price -->
+          <p class="productPrice">$ 150</p>
+          <!-- buy button -->
+          <button class="productButton">Buy Now</button>
+        </div>
+        <!-- card 2 -->
+        <div class="card">
+          <!-- image -->
+          <img
+            class="cardImg"
+            src="./images/Retro TV and Console.png"
+            alt="no image"
+          />
+          <!-- product name -->
+          <h3 class="productName">TELEVISIONS</h3>
+          <!-- product price -->
+          <p class="productPrice">$ 150</p>
+          <!-- buy button -->
+          <button class="productButton">Buy Now</button>
+        </div>
+        <!-- card 3 -->
+        <div class="card">
+          <!-- image -->
+          <img
+            class="cardImg"
+            src="./images/Elegant Interior Setting.png"
+            alt="no image"
+          />
+          <!-- product name -->
+          <h3 class="productName">CHAIRS</h3>
+          <!-- product price -->
+          <p class="productPrice">$ 150</p>
+          <!-- buy button -->
+          <button class="productButton">Buy Now</button>
+        </div>
+      </div>
+    </section>
+    <!-- Banner section -->
+
+    <section id="mainBanner" class="banner">
+      <h2 class="aboutHead">ABOUT US</h2>
+      <p class="aboutPara">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Molestiae
+        earum distinctio animi ipsum eos officia quis ratione dolorum! Sit
+        illum, ipsa assumenda quibusdam corrupti et nam temporibus natus nostrum
+        soluta.
+      </p>
+      <button class="aboutButton">LET'S TALK</button>
+    </section>
+    <!-- Footer section -->
+
+    <section id="mainContact" class="contact">
+      <!-- contact us  -->
+      <div class="contactDiv">
+        <h3 class="contactHead">CONTACT US</h3>
+        <h4 class="contactPhn">PH NO : +001 583217587</h4>
+        <h5 class="contactMail">Email : Info@gmail.com</h5>
+
+        <div class="socialIcons">
+          <a class="iconLink" href="">
+            <i class="fa-brands fa-square-facebook"></i
+          ></a>
+          <a class="iconLink" href=""
+            ><i class="fa-brands fa-square-instagram"></i
+          ></a>
+          <a class="iconLink" href=""><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <!-- subscribe -->
+
+      <div class="subscribe">
+        <h3 class="subHead">JOIN US MAIL</h3>
+        <div class="box">
+          <input class="subInput" type="email" placeholder="Email" />
+          <button class="subButton">JOIN</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- last foot -->
+    <p class="foot">
+      &copy; Designed by Nov 26 Luminar Technolab Batch FARHAN K , All rights
+      reserved
+    </p>
+  </body>
+</html>

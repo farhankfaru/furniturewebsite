@@ -1,0 +1,237 @@
+HTML notes :
+
+  
+
+ 1. used to displey contents on browser , skeleton of webpage 
+ 2. html document structure ,
+  <html>
+  <head>
+   meta tags: used to provide additional information like title ,style , script 
+  </head>
+  <body>
+  contents should be displayed in browser 
+  </body>
+  </html>
+  3.html elements :
+  - <tagname> contents </tagname>
+  self closing tags - <tag-name>
+
+
+   4. html attributes - contents along with the starting tags
+
+   attributes-name =""
+   attributes-name 
+   5. basic tags : h1-h6 tags 
+     - paragraph : p tag
+     - text formatting tag = b, i, em, mark , sub, sup
+      b= for bolding ,
+      i&em = for italic,
+      mark= for highlights the contents 
+
+       sub= subscript for the contents 
+       sup= the content inside this tag will be shows as like number square writing 
+          
+           link = a tag , attributes= href, target 
+
+            6. 
+             ordered list= ol tag    , li= listing the contents as by the order 
+             unordeered list = ul tag 
+              discription list  = dl tag , dt tag - for subhead , dd tag - for the description 
+
+                7.     table = table tag , thead  , tbody - th, tr 
+                 8. image = img tag , attributes = src , alt 
+                  src for the link or path , alt  using for in the browser when  the image does not load , then this content will work 
+                  video = video tag = attributes - controls , autoplay
+                   embeded data : iframe tag
+                    container tags =   have opening and close  tag , eblock elements -
+                      
+                         div , section , article 
+
+
+  10. br tag = this tag using for line break and  go to the next line 
+
+     11.  Forms -
+
+  ----------------------------------------------------------------------------------------
+
+  
+ Css - cascading style sheet
+
+  1- it is used to style and design html webpages, (elements)
+  2- css syntax :
+   selectors {
+     property : value
+   }
+
+    3- ways to apply css to html elements 
+     1. inline css : inside html tags using "style " attribute - style="property: " value" , 
+     2. internal css , using style tag , inside the html head tag .
+     3. external css - using external css file , and link that to the html file , 
+     also the better way is external way . 
+
+      
+
+      4- selectors : is used to select or target html elements that you want to apply style, 
+      eg: id -# ,  class- . , universal -*,
+       universal = used to select all html elements in a html page , using (*) symbol.
+       class =  used to select one more elements in at a time , grouping that elements .
+       id = used to select and style a unique html  element
+       
+
+        5 - combinators: these are special symobos and characters used to define the relationshiop between the html elements . they helpy you target htm lelmeents to style  based on their position and relationshiop in hrml structure,
+
+   combinators                                       symbol                                 meaning
+   --------------                              -----------------------                  ---------------------------
+
+   1. Descendent combinators                    space()                                used to target and style all Descendent of parent tag 
+   2. child                                      >                                    usedt to select direct child
+   3. adjacent sibling                          +                                       used to select immediate sibling 
+   4. general sibling                            ~                                        used to select all following sibling 
+
+
+      6 - box model -  every html elements is display as as rectangular box , it consists of content , padding  , border, margin with together determines the total size and space occupy by the html elements . understanding box model helps to control the sizes  ans spacing ofelements
+
+       - content - actual information inside the element 
+        - padding- space between content and border 
+         - border - surrounds content adn padding 
+         - margin - space outside the border
+
+          7- display in css 
+           
+            - block - starts o a new line and allows width and height 
+            - inline - stars on same line and dows not allow width and height 
+             - inline-block - stars on a same line and allows height and width 
+              - none -  completely hides the element , it does not take any space in webpage 
+    8. flexbox - flex layout . rows and columns
+        - container / parent elements (used to contain items displayed as flex )
+        -  grid item (items containing in the containere tag )
+        - grid properties = 
+          - define  column : grid template column ,  flexible column use fr (fraction of available unit ) ,   
+    - define row : grid- template-row, 
+    - space between rows and column : gap
+    - align whold grid horizontall : justify- content , 
+    - align whold grid vertically : aling- content
+    - 
+
+     9 - position :
+      -----------------
+
+       - static : is the default position of every html elements , it appears on the normal document flow 
+       - fixed : A fixed element is position relative to the browser window , it stays in the same position even the page is scrolled 
+       - stick : a sticky behaves like static until a specified scroll position reached , after that it behaves like fixed 
+       - relative : a relative element stays in a normal document flow , but can be moved from its oariginal position using top , right , left , bottom , 
+       - absolute: an absolute element is removed from normal document flow , it is positioned relative to its mearest postioned parent 
+
+
+  z - index : it is a property controls the stacking order of overlapping elements in a webpage , when two or more elements overlpas , z-index decides which elements appears infront and which appears behind 
+      
+
+       9 - media query : it is a css technique and to make a website responsive by applying different styles nasaead on screenshoted ,device type or screen orientation 
+
+        syntax : @media(condition){
+          selector{
+            property:value
+          }
+        }
+
+         - break out points 
+         - mobile : uptp 400px 
+         - tablet : 481px to 768px
+
+         - laptop :  767px to 1024px
+         -desktop : 1025px to 1200px 
+          
+           10 . colors- 
+            1.  color name 
+            2. rgb color - red , green ,blue 
+            rgb(0,0,0,0.5)
+             alpha value varies  from 0 to 1 
+              0- full transparent
+              0.5 - 50% transparent
+              1- fully visible
+
+
+               4 . hex color 
+               hexa decimar colors start with # 
+               syntax : rgb(19, 54, 66)
+               5. hsl : hue , saturation , lightness
+
+                - css units - these defines the soze of elements such as width , height , margin ,padding , fontsize and spacing 
+                - absolute units :
+                eg : px , in, cm, 
+
+                 
+                - relative units : these value depends on another value 
+                - percentage : relative to the parent element 
+                 eg : width :50% , if the parent is 400px then width = 200px 
+                 - rem : relative to the root (html font size )
+                 eg : html{
+                  fontsize: 16px
+                 }
+                 h1{
+                  fontsize : 2 rem 
+                 }
+
+                  result : 2*16= 32px
+
+                   - em : relative to the parent fontsize
+                    eg: parent- fontsize : 20px
+                    child- fontsize- 2em 
+                     result- 2*20=400px
+
+                     - vh : viewport height
+                      1vh: 1% of browsers height 
+                      - vw : viewport width 
+                      1vw : 1% of browser width 
+                       if the browser width is 1000px the 50vw = 500px
+                       - fr (fraction unit ) - fraction of available space ( only uses in css grid )
+       
+        11 - pseudo class  :
+
+            it is a special keyword added to css selector a special of an html element in simple words , it allows us to apply css when an element is in a particular condition 
+             eg: hover, active , clicked , visited etc ,
+             syntax : selector:pseudo-class{
+               property:value
+             }
+
+              12- box shadow : syntax box shadaow: horizontal-offset vertical-offset blur-radius color 
+          
+     13  - keyframes : it is a css  rule used to define different stages of an element it tells the browser how an element should change from the beginnig to the end 
+
+      syntax: @keyframes function-name {
+        0%{
+          property :value 
+        }
+        100% {
+        propery: value 
+        }
+      }
+
+       git &git hub
+       ------------
+
+        git - it is a version control system 
+          - version controls means keeping track of changes made to project 
+
+          - track changes in the code 
+          - save different versions of the code
+          - working with other developers
+          - restore old versions if something goes wrong
+            
+             repositary - it is a simply a project folder that git manages 
+             - commit : it is a saved snapshot of your project at a  specific point of time 
+               - 
+
+
+        git hub - it is a cloud platform that stores git repositaries online, where git projects  are stored , shared and collabrated 
+
+      basic git commands 
+      ----------------
+
+       git --version : check if git is installed 
+       git init  : initialize  a new git repositary 
+       git status : show the   current status of the repositary 
+
+        git add . : stage all changes 
+
+  
